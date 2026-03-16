@@ -1,0 +1,2 @@
+Asunto del Ticket,Descripción del problema,Prioridad Sugerida,timestamp
+Web Access,I have a critical error processing my payment in the web,"{""label"": ""high"", ""confidences"": [{""label"": ""high"", ""confidence"": 0.542159378528595}, {""label"": ""medium"", ""confidence"": 0.3512057363986969}, {""label"": ""low"", ""confidence"": 0.10527744889259338}]}",2026-03-16 16:44:41.998879
